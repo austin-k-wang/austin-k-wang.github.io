@@ -8,7 +8,7 @@ subtitle: Research Scientist @ ByteDance Seed. Caltech CS.
 
 profile:
   align: right
-  image: wukang-pfp.jpg
+  image: austin_wang_pfp.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Palo Alto, CA</p>
